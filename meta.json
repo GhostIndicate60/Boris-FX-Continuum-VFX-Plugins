@@ -1,0 +1,23 @@
+{
+  "repo": "boris-fx-continuum-vfx-plugins",
+  "product": "Boris FX Continuum VFX Plugins",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-part1",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "system-tools",
+  "topics": [
+    "boris-fx-continuum-vfx-plugins",
+    "boris-fx",
+    "boris-fx-plugins",
+    "how-to-install-boris-fx",
+    "how-to-setup-boris-fx",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "boris-continuum"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Boris FX Continuum VFX Plugins"
+}
